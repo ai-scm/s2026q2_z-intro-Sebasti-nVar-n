@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="43K1TobVoWzM2gGCgX38">
+    <mxGraphModel dx="1786" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-5" edge="1" parent="1" source="K9UUYJbhvExuTnXKmnkf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Adaptación y Setup (Inducción Inicial)&lt;/font&gt;&lt;/h3&gt;&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&amp;nbsp;Imagen corporativa (foto/firma/calendario), presencialidad y accesos iniciales (GitHub/AWS/ClickUp).&lt;/font&gt;&lt;/h3&gt;&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b data-path-to-node=&quot;5,2,0&quot; data-index-in-node=&quot;0&quot; style=&quot;&quot;&gt;Explicación breve:&lt;/b&gt; &quot;Comencé mi integración alineándome con la cultura operativa de Blend360 y configurando mi entorno de trabajo para garantizar trazabilidad y visibilidad en el equipo.&quot;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="190" width="240" x="-20" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h4&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;consolidado semanal&lt;/font&gt;&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="291" x="294.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-12" edge="1" parent="1" source="K9UUYJbhvExuTnXKmnkf-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Nivelación Técnica (Formación)&lt;br&gt;Scrum, Git (flujos de trabajo), Docker (contenerización).&lt;/font&gt;&lt;/h3&gt;&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b data-path-to-node=&quot;8,2,0&quot; data-index-in-node=&quot;0&quot;&gt;Explicación breve:&lt;/b&gt; &quot;Continué nivelando mis competencias técnicas, enfocándome en metodologías ágiles y herramientas fundamentales de despliegue y versionado.&quot;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="190" width="240" x="320" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="K9UUYJbhvExuTnXKmnkf-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Especialización (MLOps y AIOps)&lt;br&gt;Ciclo de vida ML, MLOps Stack Canvas y relación MLOps-AIOps.&lt;br&gt;&lt;b data-path-to-node=&quot;11,2,0&quot; data-index-in-node=&quot;0&quot;&gt;Explicación breve:&lt;/b&gt; &quot;Finalicé el dia integrando la arquitectura MLOps con la operatividad de AIOps, entendiendo cómo los modelos aportan valor a la infraestructura.&quot;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="190" width="240" x="650" y="195" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
